@@ -1,8 +1,8 @@
 all: build
 
 build:
-	gcc -O3 -o ./bin/sample ./main.c -lm
-	gcc -g3 -O0 -o ./bin/debug ./main.c -lm
+	/opt/gcc-16/bin/gcc -O3 -o ./bin/sample ./main.c -lm
+	/opt/gcc-16/bin/gcc -g3 -O0 -o ./bin/debug ./main.c -lm
 
 bclang:
 	clang -O3 -o ./bin/sample ./main.c

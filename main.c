@@ -4,7 +4,7 @@
 #define USER "Bob"
 
 int main(void) {
-    const int n = 123;
+    const int n = 12345;
     printf("%s, %s\n", HELLO, USER);
     printf("n: %d\n", n);
 
